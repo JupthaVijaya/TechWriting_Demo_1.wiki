@@ -15,3 +15,8 @@ Here comes my text. The next one is a set of steps:
 1. 
 1.
 
+> text for a quote 
+
+| col1 | col2| col3 |
+--- | --- | ---
+

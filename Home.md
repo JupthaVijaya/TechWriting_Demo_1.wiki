@@ -32,7 +32,7 @@ Tables in the wiki:
 | col1 | col2| col3 |
 --- | --- | ---
 
-![image](https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/1015f/MainBefore.jpg)
+![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_HsBEo0edq-axFIviwBV_ywyBrYO1tL5cuw&s)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">

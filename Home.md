@@ -12,7 +12,7 @@ Here comes my text. The next one is a set of steps:
 
 careers_juptha@outlook.com
 * 1. 1. 1. 
-* 
+* 1.
 1. 
 1.
 

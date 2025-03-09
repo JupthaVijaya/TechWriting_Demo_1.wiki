@@ -32,7 +32,7 @@ Tables in the wiki:
 | col1 | col2| col3 |
 --- | --- | ---
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/1015f/MainBefore.jpg)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
